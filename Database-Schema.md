@@ -1,1 +1,3 @@
-![Yelp-clone (1)](https://user-images.githubusercontent.com/89940156/167712244-680a9de6-ddec-4238-b859-a1feaa653bf0.png)
+
+![Yelp-clone (2)](https://user-images.githubusercontent.com/89940156/167724489-1c0b6a7d-7058-4e4f-9f21-a1d97beff04a.png)
+
