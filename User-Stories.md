@@ -32,4 +32,3 @@
 
 ## Map
  * As a logged in or non logged in user, I can see all the business listings near my location.
- * As a logged in or non logged in user, I 
