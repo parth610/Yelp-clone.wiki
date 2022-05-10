@@ -1,1 +1,1 @@
-Welcome to the Split-Wise-Clone wiki!
+Welcome to the Yelp-clone wiki
