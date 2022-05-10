@@ -24,7 +24,7 @@
 
 ***
 
-#Bonus
+# Bonus
 
 ## Search
  * As a logged in or non logged in user, I can search any business listing by type, location and name.
